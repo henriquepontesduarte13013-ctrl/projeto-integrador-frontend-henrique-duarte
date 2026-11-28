@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Confira informações, plataformas e avaliações dos seus jogos favoritos na GAMEVERSE.">
+  <meta name="theme-color" content="#0d0d12">
+
+  <title>Detalhes do jogo | GAMEVERSE</title>
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/detalhes.css">
+
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/detalhes.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo" aria-label="GAMEVERSE - Página inicial">
+        <span class="logo-texto">GAME<span>VERSE</span></span>
+      </a>
+
+      <a href="index.html#catalogo" class="nav-link">
+        Voltar ao catálogo
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="detalhes-jogo" id="detalhes-jogo">
+
+      <div class="detalhes-carregamento" id="detalhes-carregamento">
+        Carregando informações do jogo...
+      </div>
+
+      <div class="detalhes-conteudo" id="detalhes-conteudo" hidden>
+
+        <div class="jogo-cabecalho">
+          <img id="jogo-capa" src="" alt="">
+
+          <div class="jogo-identificacao">
+            <span class="jogo-categoria" id="jogo-categoria"></span>
+
+            <h1 id="jogo-titulo"></h1>
+
+            <p id="jogo-desenvolvedora"></p>
+
+            <p id="jogo-resumo"></p>
+          </div>
+        </div>
+
+        <section class="jogo-secao">
+          <h2>Sobre este jogo</h2>
+          <p id="jogo-descricao"></p>
+        </section>
+
+        <section class="jogo-secao">
+          <h2>Onde jogar</h2>
+          <div id="jogo-plataformas" class="plataformas-lista"></div>
+        </section>
+
+        <section class="jogo-secao">
+          <h2>Informações do jogo</h2>
+          <div id="jogo-informacoes"></div>
+        </section>
+
+      </div>
+
+      <div class="detalhes-erro" id="detalhes-erro" hidden>
+        <h1>Não encontramos esse jogo.</h1>
+        <p>Confira o catálogo e escolha outro jogo.</p>
+        <a href="index.html#catalogo">Voltar ao catálogo</a>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>GAMEVERSE — Explore, descubra e jogue.</p>
+  </footer>
+</body>
+</html>
