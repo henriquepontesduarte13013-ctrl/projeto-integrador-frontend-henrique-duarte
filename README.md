@@ -110,10 +110,39 @@ Utilize um servidor local (necessário para carregar as legendas `<track>`, que 
 
 1. Clone ou baixe este repositório.
 2. Na pasta do projeto, execute:
+3. Acesse `http://localhost:8000` no navegador.
 
-   ```bash
-   python -m http.server 8000
-   ```
+O vídeo de destaque não acompanha o repositório. Adicione `assets/videos/destaque.mp4` (e, opcionalmente, `destaque.webm`) para ativar o player. Sem esses arquivos, a página mostra um aviso.
+
+## Avaliação em Pares
+
+Esta seção será preenchida conforme as orientações da disciplina, incluindo as avaliações realizadas pelos integrantes do grupo.
+
+# Relatório de Avaliação por Pares das Atividades Práticas
+
+**Disciplina:** Desenvolvimento Front-end para Web
+**Projeto avaliado:** projeto-integrador-frontend-henrique-duarte (GAMEVERSE, Catálogo Interativo de Jogos)
+**Repositório:** https://github.com/henriquepontesduarte13013-ctrl/projeto-integrador-frontend-henrique-duarte
+**Autor do projeto:** Henrique Duarte
+**Revisor:** Eduardo França Lins de Albuquerque
+**Escopo:** Aulas 1 a 15, conforme o checklist da Seção 6 do Guia do Aluno
+**Data da análise:** 23 de novembro de 2026
+
+
+## 1. Auditoria Lighthouse utilizada como evidência
+
+| Categoria | Pontuação |
+|---|---|
+| Performance | 97 |
+| Accessibility | 100 |
+| Best Practices | 100 |
+| SEO | 100 |
+
+---
+
+## 2. Resultados por aula
+
+### Aula 1: Git e GitHub
 
 3. Acesse `http://localhost:8000` no navegador.
 
@@ -122,3 +151,8 @@ O vídeo de destaque não acompanha o repositório. Adicione `assets/videos/dest
 ## Avaliação em Pares
 
 Esta seção será preenchida conforme as orientações da disciplina, incluindo as avaliações realizadas pelos integrantes do grupo.
+=======
+O projeto apresenta desempenho consistente e sólido nas Aulas 1 a 11, com código legível, boa documentação e resultados excelentes na auditoria Lighthouse. As notas reduzidas concentram-se nas Aulas 12 a 15, em que não foram encontradas as branches e as evidências exigidas pelo checklist.
+=======
+**Avaliações pendentes:** aguardando realização e preenchimento.
+
